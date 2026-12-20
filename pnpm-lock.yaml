@@ -58,7 +58,7 @@ importers:
         version: 3.4.17
       tar:
         specifier: '>=8.0.2'
-        version: 8.0.2
+        version: 8.1.10
       typescript:
         specifier: 5.7.3
         version: 5.7.3
@@ -2059,8 +2059,8 @@ packages:
     engines: {node: '>=10'}
     deprecated: Old versions of tar are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exhorbitant rates) by contacting i@izs.me
 
-  tar@8.0.2:
-    resolution: {integrity: sha512-1keL/dBVXwzliTinVjILeV/qZ2K3NNVFpg4JM1h3REOUJFamSLZmzVbCJXS6mF91//NwSaCbQ0gqmNwzE+ExCA==}
+  tar@8.1.10:
+    resolution: {integrity: sha512-2IlAw0dLp0+kNuJYBrd8mqvIWu7TBJUY3+C0iJW2FvjIKGlzxwVVGN37xrdjvMzCmwxBgDSSYUjJa5LvAvw5Cg==}
     engines: {node: '>=22'}
 
   thenify-all@1.6.0:
@@ -4345,7 +4345,7 @@ snapshots:
       mkdirp: 1.0.4
       yallist: 4.0.0
 
-  tar@8.0.2: {}
+  tar@8.1.10: {}
 
   thenify-all@1.6.0:
     dependencies:
